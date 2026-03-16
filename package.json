@@ -36,7 +36,7 @@
   "devDependencies": {
     "browserify": "~17.0.0",
     "jest": "^28.1.2",
-    "socket.io": "~4.5.1",
+    "socket.io": "~4.8.3",
     "socket.io-client": "~4.5.1"
   }
 }
